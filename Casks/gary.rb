@@ -1,6 +1,6 @@
 cask "gary" do
-  version "0.9.1"
-  sha256 "5c72c6a1b09d3c03dc130c64451644f4a1daad653c148a0ed2218435754b2de0"
+  version "0.9.2"
+  sha256 "9092b9fa5c2dbb5424a10d24d09b1a9154c7b5b8ab3b8c45792611b073dd59ab"
 
   url "https://github.com/sndrgrdn/gary/releases/download/v#{version}/Gary-#{version}.zip"
   name "Gary"
