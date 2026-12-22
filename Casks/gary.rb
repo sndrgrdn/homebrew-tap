@@ -1,10 +1,10 @@
 cask "gary" do
-  version "0.9.2"
-  sha256 "9092b9fa5c2dbb5424a10d24d09b1a9154c7b5b8ab3b8c45792611b073dd59ab"
+  version "0.10.0"
+  sha256 "2c703c83f4b93f8d5cb3be942e11b3fa4271b5f49dadf63821b8e62c65abc0b8"
 
   url "https://github.com/sndrgrdn/gary/releases/download/v#{version}/Gary-#{version}.zip"
   name "Gary"
-  desc "Shell that draws a bar, panels, overlays and menus from TypeScript plugins"
+  desc "Desktop shell in Rust on Rune"
   homepage "https://github.com/sndrgrdn/gary"
 
   livecheck do
@@ -13,7 +13,7 @@ cask "gary" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
   app "Gary.app"
   binary "#{appdir}/Gary.app/Contents/MacOS/gary"
