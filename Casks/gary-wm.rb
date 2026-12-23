@@ -1,6 +1,6 @@
 cask "gary-wm" do
-  version "0.1.1"
-  sha256 "175733ec19ea6a8c68fdc9a38ee4a0b43bda8df20daee6d36250f14fc30ffec6"
+  version "0.2.0"
+  sha256 "64099dded7e9264eb5d441768fd1b6fa842e10ea73b5d8f11067db9bb179f322"
 
   url "https://github.com/sndrgrdn/gary-wm/releases/download/v#{version}/GaryWM-#{version}.zip"
   name "Gary WM"
