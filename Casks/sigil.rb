@@ -1,6 +1,6 @@
 cask "sigil" do
-  version "0.2.0"
-  sha256 "616e5785f208752253f03f149be92e800f6eef3c4a881d47fc0454d32eca1321"
+  version "0.2.1"
+  sha256 "402cd96b11356fac2c86f45d8e00a99b25b4308060285c3d4e05b3276317b03f"
 
   url "https://github.com/sndrgrdn/sigil/releases/download/v#{version}/Sigil-#{version}.zip"
   name "Sigil"
